@@ -1,7 +1,14 @@
-<?php
+<?php  
 
 use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\ResultatController;
 
-Route::get('/', function () {
-    return view('welcome');
-});
+Route::view('/', 'accueil');
+
+Route::view('/presentation', 'presentation');
+
+Route::get('/resultat',[ResultatController::class,'index']);
+
+Route::view('/contact','contact');
+
+?>
